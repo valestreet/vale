@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja de Roupas</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; text-align: center; background-color: #f9f9f9; }
+        header { background-color: #000; color: #fff; padding: 20px; }
+        .hero { padding: 50px 20px; background: #fff; border-bottom: 1px solid #ddd; }
+        .container { max-width: 800px; margin: auto; padding: 20px; }
+        
+        /* Estilo dos Botões */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 80%;
+            max-width: 300px;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            color: white;
+            transition: 0.3s;
+        }
+        
+        .whatsapp { background-color: #25D366; }
+        .instagram { background-color: #E1306C; }
+        .btn:hover { opacity: 0.8; transform: scale(1.05); }
+
+        .produtos { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+        .card { background: white; border: 1px solid #ddd; padding: 10px; width: 200px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NOME DA SUA LOJA</h1>
+        <p>As melhores tendências para você</p>
+    </header>
+
+    <section class="hero">
+        <h2>Fale com a gente ou siga nossas novidades!</h2>
+        
+        <a href="https://wa.me/SEUNUMERO" target="_blank" class="btn whatsapp">
+            Chamada no WhatsApp
+        </a>
+
+        <a href="https://instagram.com/SEUUSUARIO" target="_blank" class="btn instagram">
+            Siga no Instagram
+        </a>
+    </section>
+
+    <div class="container">
+        <h3>Nossos Destaques</h3>
+        <div class="produtos">
+            <div class="card">
+                <div style="background:#eee; height:150px; margin-bottom:10px;">FOTO 1</div>
+                <p>Vestido Elegante</p>
+                <strong>R$ 120,00</strong>
+            </div>
+            <div class="card">
+                <div style="background:#eee; height:150px; margin-bottom:10px;">FOTO 2</div>
+                <p>Blusa Casual</p>
+                <strong>R$ 59,90</strong>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
